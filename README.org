@@ -5,7 +5,7 @@ streams.
 
 |---------+----------------------------------------------------------------------|
 | source  | git:https://github.com/trivial-gray-streams/trivial-gray-streams.git |
-| commit  | e9adf98                                                              |
+| commit  | 257d73e                                                              |
 | systems | trivial-gray-streams                                                 |
 |---------+----------------------------------------------------------------------|
   
