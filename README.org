@@ -3,9 +3,14 @@
 This system provides an extremely thin compatibility layer for gray
 streams.
 
+This package is the upstream source below plus a temporary patch,
+=egcl.patch=, that adds Evergreen Common Lisp (EGCL) support.
+=prep.sh= applies it before packaging.  Remove both once
+https://github.com/trivial-gray-streams/trivial-gray-streams/pull/20 is merged.
+
 |---------+----------------------------------------------------------------------|
 | source  | git:https://github.com/trivial-gray-streams/trivial-gray-streams.git |
-| commit  | 257d73e                                                              |
+| commit  | 0000000                                                              |
 | systems | trivial-gray-streams                                                 |
 |---------+----------------------------------------------------------------------|
   
