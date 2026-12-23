@@ -10,7 +10,7 @@ https://github.com/trivial-gray-streams/trivial-gray-streams/pull/20 is merged.
 
 |---------+----------------------------------------------------------------------|
 | source  | git:https://github.com/trivial-gray-streams/trivial-gray-streams.git |
-| commit  | 0000000                                                              |
+| commit  | 257d73e                                                              |
 | systems | trivial-gray-streams                                                 |
 |---------+----------------------------------------------------------------------|
   
